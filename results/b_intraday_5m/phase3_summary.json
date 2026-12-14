@@ -1,0 +1,70 @@
+{
+  "broker": "flattrade",
+  "integrity": {
+    "open_abs_diff_median_bp": 16.902598774559685,
+    "close_abs_diff_median_bp": 7.949125596184992,
+    "share_open_equal": 0.013477088948787063,
+    "share_close_equal": 0.04043126684636118
+  },
+  "preregistered_family": "cnnlstm",
+  "family_prewindow_val_ic": {
+    "cnnlstm": 0.1553,
+    "aelstm": 0.1175,
+    "transformer": 0.0766,
+    "encdec": 0.0732,
+    "tcn": 0.0719,
+    "mlp_tab": 0.0672,
+    "gru": 0.0362,
+    "lstm": 0.033
+  },
+  "config": {
+    "encoder": "cnnlstm",
+    "hidden": 32,
+    "layers": 1,
+    "width": 32,
+    "depth": 2,
+    "act_seq": "tanh",
+    "act_tab": "geglu",
+    "act_fuse": "silu",
+    "bias": true,
+    "norm": true,
+    "optimizer": "adagrad",
+    "lr": 0.0005583914901463182,
+    "wd": 0.006061906205299968,
+    "dropout": 0.009308774294330347,
+    "batch": 128,
+    "schedule": "onecycle",
+    "aux_w": 0.4387360067635265
+  },
+  "preregistered_strategy": {
+    "rule": "short-only, S_ens > past-blocks q0.9, stop 0.35xATRd, target 3.0R",
+    "trades": 129,
+    "win_rate": 0.49612403100775193,
+    "avg_R": 0.0735857885174045,
+    "t_stat": 0.8502787247207312,
+    "avg_R_H1": 0.05813161755511148,
+    "avg_R_H2": 0.08471279161025545,
+    "total_return": 0.09280498863473596,
+    "max_drawdown": -0.05814540551091618,
+    "avg_cost": 11.632611134148227,
+    "pct_target": 0.015503875968992248,
+    "pct_stop": 0.29457364341085274,
+    "pct_eod": 0.689922480620155,
+    "bootstrap": {
+      "mean_R": 0.0735857885174045,
+      "ci95_lo": -0.08977142515696748,
+      "ci95_hi": 0.2449134458888344,
+      "p_mean_gt_0": 0.809
+    }
+  },
+  "monte_carlo_1y": {
+    "trading_days_per_year": 114,
+    "median_1y_return": 0.09184432698132028,
+    "p5_1y_return": -0.08031100144372194,
+    "p95_1y_return": 0.2994186865941755,
+    "p_loss_1y": 0.1912,
+    "median_max_dd": -0.07803912207556951,
+    "p5_max_dd": -0.1484454863935415
+  },
+  "runtime_s": 823.6738696098328
+}

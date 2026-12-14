@@ -39,3 +39,12 @@ papers/
 *.docx
 *.xlsx
 *.log
+
+# Committed research output — reports, tables and figures.
+# The blanket results/, reports/ and *.csv rules above would otherwise hide these.
+!results/
+!results/**
+!figures/
+!figures/**
+!docs/
+!docs/**
